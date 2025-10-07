@@ -49,6 +49,7 @@ h2{
 
 h3{
     font-size: 1.8rem;
+    color:var(--blanco);
 }
 
 h1,h2,h3{
@@ -150,6 +151,7 @@ h1,h2,h3{
     .nav-bg {
         flex-direction: row; /* <-- El logo y el menú vuelven a estar en fila */
         justify-content: space-between; /* <-- Esto los separa a los extremos */
+        margin-bottom: 0rem;
     }
 
     .nav-bg .navegacion_principal,
@@ -191,6 +193,7 @@ h1,h2,h3{
     background-repeat: no-repeat;
     background-size: cover;
     height: 450px;
+    height: 50rem;
     position: relative;
     margin-bottom: 2rem;
 }
@@ -200,11 +203,10 @@ h1,h2,h3{
     background-color: rgba(0,0,0,.7);
     background-color: rgb(0 0 0 / 70%);
     width: 100%;
-    height: 100%;
+    height: 70rem;
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
 }
 
 .contenido-hero h2,
@@ -212,10 +214,11 @@ h1,h2,h3{
     color:var(--blanco);
 }
 
-.contenido-hero .ubicacion{
-    align-items: flex-end;
-    justify-content: center;
-    flex-direction: column;
+.contenido-hero .ubicacion {
+    display: flex;
+    flex-direction: column; /* Apila la imagen y el texto verticalmente */
+    align-items: center;    /* Centra ambos elementos horizontalmente */
+    text-align: center;     /* Centra el texto dentro de su propio div */
 }
 
 .contenido-hero .ubicacion .img-neonOswi{
@@ -224,13 +227,43 @@ h1,h2,h3{
     height: 30rem;
 }
 
+.descripciones-Header{
+    height: 30%;
+    padding: 2rem;
+}
+
 @media (min-width: 768px) {
-    .contenido-hero .ubicacion{
+    .hero{
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 450px;
+        position: relative;
+        margin-bottom: 2rem;
+    }
+
+    .contenido-hero{
+        position: absolute;
+        background-color: rgba(0,0,0,.7);
+        background-color: rgb(0 0 0 / 70%);
+        width: 100%;
+        height: 100%;
         display: flex;
+        flex-direction: column;
         align-items: center;
-        width: 50rem;
-        justify-content: space-between;
-        flex-direction:row;
+        justify-content: center;
+    }
+
+    .contenido-hero .ubicacion {
+        flex-direction: row;      /* Pone la imagen y el texto uno al lado del otro */
+        justify-content: center;  /* Centra el grupo horizontalmente */
+        align-items: center;      /* Alinea verticalmente la imagen y el texto */
+        gap: 3rem;                /* Agrega un espacio entre la imagen y el texto */
+        width: auto;              /* Elimina el ancho fijo para un mejor centrado */
+    }
+
+    .descripciones-Header{
+        height: 100%;
+        padding: 2rem;
     }
 }
 
@@ -421,7 +454,7 @@ h1,h2,h3{
 
     .nft{
         display: flex;
-        width: 33%;
+        width: 32%;
         background-color: #1a1a2e;
         height: 45rem;
         border-radius: 1rem;
